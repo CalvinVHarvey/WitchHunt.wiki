@@ -1,6 +1,6 @@
-#About Witch Hunt
+# About Witch Hunt
 
-##Introduction
+## Introduction
 
 Witch Hunt is a multiplayer murder mystery style of game. In which one player is selected to play as the witch whose objective is to try and kill the other players. There is also a player selected as a hunter whose objective is to kill the witch, and the other players play as survivors who are suppose to try and survive. There are items that spawn around the map. As well as abilities the witch is able to select to use in the game. 
 
