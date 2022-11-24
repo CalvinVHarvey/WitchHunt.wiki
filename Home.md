@@ -20,7 +20,7 @@ Controls for the game are very straight forward and easy to understand. The game
 * Up and down arrow: to cycle through witch abilities
 * G: to drop item in hand
 
-##Witch Abilities
+## Witch Abilities
 
 * Imitate: Disguise as a player. Please note you must have clicked on a player to select which one you wish to disguise as. 
 * Hide: Which turns you invisible
